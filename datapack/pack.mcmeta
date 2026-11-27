@@ -1,0 +1,10 @@
+{
+  "pack": {
+    "description": [
+      {"text": "Wither Death", "color": "dark_red", "bold": true},
+      {"text": "\nСмерть = 10 минут наблюдателем", "color": "gray"}
+    ],
+    "min_format": [94, 1],
+    "max_format": [94, 1]
+  }
+}

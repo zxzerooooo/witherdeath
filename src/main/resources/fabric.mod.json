@@ -1,0 +1,24 @@
+{
+	"schemaVersion": 1,
+	"id": "witherdeath",
+	"version": "${version}",
+	"name": "Wither Death",
+	"description": "On death: the Wither roar for nearby players, a 10-minute ban (name + IP) and a hidden tab list.",
+	"license": "CC0-1.0",
+	"environment": "server",
+	"entrypoints": {
+		"main": [
+			"com.hardcore.witherdeath.WitherDeath"
+		]
+	},
+	"mixins": [
+		"witherdeath.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"icon": "assets/witherdeath/icon.png"
+}

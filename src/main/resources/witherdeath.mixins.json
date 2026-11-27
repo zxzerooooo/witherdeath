@@ -1,0 +1,7 @@
+{
+	"required": true,
+	"package": "com.hardcore.witherdeath.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": ["PlayerInfoEntryMixin"],
+	"injectors": { "defaultRequire": 1 }
+}
